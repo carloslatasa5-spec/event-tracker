@@ -1,0 +1,17 @@
+{
+  "name": "EventTracker",
+  "short_name": "EventTracker",
+  "description": "Registra eventos y descubre tus patrones",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0a12",
+  "theme_color": "#0f0f1a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/twemoji:calendar.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
