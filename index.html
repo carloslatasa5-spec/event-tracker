@@ -57,7 +57,7 @@
 
   /* ─── SCREENS ─── */
   .screen {
-    display: none;
+    display: none !important;
     position: fixed;
     inset: 0;
     z-index: 10;
@@ -1025,7 +1025,7 @@ function translateFirebaseError(code) {
 // ─── App ───
 function showApp() {
   document.getElementById('auth-screen').classList.remove('active');
-  document.getElementById('bottom-nav').classList.add('visible');
+document.getElementById('auth-screen').style.display = 'none';
   showScreen('home');
   subscribeData();
 }
